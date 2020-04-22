@@ -1,3 +1,13 @@
+# Computer
+
+## System Requirements
+
+## Setup
+
+### Drivers
+
+### Connections
+
 # Camera
 
 The camera used on the OpenWFOM system is an [Andor Zyla sCMOS](https://andor.oxinst.com/products/scmos-camera-series/zyla-4-2-scmos), with sCMOS standing for Complementary Metal-Oxide Semiconductor.
