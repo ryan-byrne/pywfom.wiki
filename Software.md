@@ -1,1 +1,0 @@
-To install the required software to run OpenWFOM, see the README on the [WFOM repository page](https://www.github.com/ryan-byrne/wfom).
