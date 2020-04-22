@@ -2,8 +2,10 @@ The camera used on the OpenWFOM system is an [Andor Zyla sCMOS](https://andor.ox
 
 ![Image of an Andor Zyla cMOS](https://andor.oxinst.com/assets/components/phpthumbof/cache/97250eb3150271782826176776610498591.c6c195de2b159dd0d16c4550e9629a70.png)
 
-## Camera Capabilities
+Camera Capabilities
 * 100 Full Frame fps via [CameraLink](https://andor.oxinst.com/assets/uploads/andor-support-resources/FAQ028.pdf)
 * 4.2 Mp Resolution
 * 82% [Quantum Efficiency](https://www.photometrics.com/learn/imaging-topics/quantum-efficiency)
+
+## Camera Setup
 
