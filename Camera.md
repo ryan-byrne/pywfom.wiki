@@ -9,3 +9,6 @@ Camera Capabilities
 
 ## Camera Setup
 
+### Assembly
+
+### Link to Computer
