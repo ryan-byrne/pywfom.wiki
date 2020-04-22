@@ -24,3 +24,13 @@ Camera Capabilities
 ### Assembly
 
 ### Link to Computer
+
+# LEDs
+
+## Setup
+
+### LED Lens Assembly
+
+### Attaching to Drivers
+
+### Wiring the Arduino
