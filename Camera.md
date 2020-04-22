@@ -1,5 +1,3 @@
-# Camera
-
 The camera used on the OpenWFOM system is an [Andor Zyla sCMOS](https://andor.oxinst.com/products/scmos-camera-series/zyla-4-2-scmos), with cMOS standing for Complementary Metal-Oxide Semiconductor.
 
 ![Image of an Andor Zyla cMOS](https://andor.oxinst.com/assets/components/phpthumbof/cache/97250eb3150271782826176776610498591.c6c195de2b159dd0d16c4550e9629a70.png)
