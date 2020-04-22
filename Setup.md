@@ -34,3 +34,7 @@ Camera Capabilities
 ### Attaching to Drivers
 
 ### Wiring the Arduino
+
+# Software
+
+To install the required software for OpenWFOM, see the README on [OpenWFOM's repository page](https://www.github.com/ryan-byrne/wfom).
