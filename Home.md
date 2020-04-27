@@ -8,4 +8,4 @@ OpenWFOM is an attempt to disseminate this technique, as well as its required te
 
 WFOM allows for real-time imaging of the brain in awake, behaving mice.
 
-The system utilizes 
+The system utilizes an [Andor Zyla cMOS](https://hillmanlab.zuckermaninstitute.columbia.edu/)
