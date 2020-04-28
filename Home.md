@@ -1,8 +1,8 @@
 # Welcome to the OpenWFOM Project
 
-WFOM stands for **Wide Field Optical Mapping** and resulted from the work of the [Laboratory for Optical Imaging](https://hillmanlab.zuckermaninstitute.columbia.edu/), which is part of Columbia University's [Zuckerman Institute](https://zuckermaninstitute.columbia.edu/).
+WFOM stands for **Wide Field Optical Mapping** and is a result of the work out of the [Laboratory for Optical Imaging](https://hillmanlab.zuckermaninstitute.columbia.edu/), which is part of Columbia University's [Zuckerman Institute](https://zuckermaninstitute.columbia.edu/).
 
-OpenWFOM is an attempt to disseminate this technique, as well as its required technology to the Open-Source community.
+**OpenWFOM** is an attempt to disseminate this technique, as well as its required technology to the Open-Source community.
 
 ## Introduction to WFOM
 
@@ -14,4 +14,10 @@ The system utilizes an [Andor Zyla sCMOS Camera](https://andor.oxinst.com/produc
 
 ## Applications for WFOM
 
-WFOM is being used for a wide range of studies to look at [Neurovascular coupling](https://hillmanlab.zuckermaninstitute.columbia.edu/content/neurovascular-coupling) and brain-wide [Resting state activity](https://hillmanlab.zuckermaninstitute.columbia.edu/content/resting-state-dynamics) in health and disease. There have also been published papers detailing the theoretical basis of conversion of WFOM signals into hemodynamic parameters, and the importance of correctly accounting for cross-talk between hemodynamics and fluorescence signals from calcium indicators such as GCaMP. 
+WFOM is being used for a wide range of studies, including looking at [Neurovascular coupling](https://hillmanlab.zuckermaninstitute.columbia.edu/content/neurovascular-coupling) as well as brain-wide [Resting state activity](https://hillmanlab.zuckermaninstitute.columbia.edu/content/resting-state-dynamics) in health and disease. 
+
+There have also been published papers detailing the theoretical basis of conversion of WFOM signals into hemodynamic parameters, and the importance of correctly accounting for cross-talk between hemodynamics and fluorescence signals from calcium indicators such as GCaMP.
+
+## More Information
+
+For a more in-depth description of WFOM and it's applications, refer to [this paper](https://www.ncbi.nlm.nih.gov/pubmed/27574312)
