@@ -8,7 +8,7 @@ To begin an acquisition, simply run the script from CMD:
 C:/wfom/>python wfom.py
 ```
 
-***Note:*** Because the default options were used, the script will run with **command line prints** and **ERROR prompts**.
+***Note:*** Because the default options were used, the script will run with **command line prints** and **ERROR prompts**. For more on OpenWFOM's command line options, refer to [the README.](https://github.com/ryan-byrne/wfom/blob/master/README.md#command-line-arguments)
 
 # The GUI's
 
