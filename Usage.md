@@ -86,3 +86,6 @@ Opened when the ```stim.jar``` file is executed.
 
 ![Stim GUI](https://imgur.com/nl0kls4.png)
 
+## 5. Preview GUI
+
+## 6. Settings Deployed
