@@ -102,7 +102,7 @@ Opened when the **[camera.jar](https://github.com/ryan-byrne/openwfom/blob/maste
 
 The Camera GUI is where the Zyla Settings are determined. Before the settings can be deployed, they must first be previewed in SOLIS.
 
-Selecting the **Preview** button sends the settings to a ```settings.txt``` file. A Python script is watching this file for changes, and when any are made, they are deployed to the camera via the ```set_parameters.pgm``` script, which is automatically executed within SOLIS via the [pywinauto](https://pypi.org/project/pywinauto/) Python Package.
+Selecting the **Preview** button sends the settings to a ```settings.txt``` file. A Python script is watching this file for changes, and when any are made, they are deployed to the camera via the **[set_parameters.pgm](https://github.com/ryan-byrne/openwfom/wiki/Andor-Basic-Scripts#set_parameterspgm)** script, which is automatically executed within SOLIS via the [pywinauto](https://pypi.org/project/pywinauto/) Python Package.
 
 Once the preview has begun, the **Continue** button will be enabled, and the settings can be sent to ```settings.json```.
 
@@ -146,4 +146,4 @@ Each setting contained within ```settings.json``` is now shown on the screen. Th
 
 These settings can also be saved and sent to the ```archive.json``` file by selecting the **Save Settings?** checkbox, enter a name, and pressing **Save Settings**. The next time you open the **Info GUI**, these settings will be presented as an option.
 
-Selecting the **Begin Acquisition** button will, you guessed it, start the acquisition. Python is now able to recognize the completed ```settings.json``` file and will start an acquisition in SOLIS via the ```acquire.pgm``` script via the same means that were used for the ```set_parameters.pgm``` script. 
+Selecting the **Begin Acquisition** button will, you guessed it, start the acquisition. Python is now able to recognize the completed ```settings.json``` file and will start an acquisition in SOLIS via the ```acquire.pgm``` script via the same means that were used for the **[set_parameters.pgm](https://github.com/ryan-byrne/openwfom/wiki/Andor-Basic-Scripts#acquirepgm)** script. 
