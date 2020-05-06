@@ -79,7 +79,7 @@ The second JSON file used by OpenWFOM is ```archive.json```, which stores:
 
 ## Info GUI
 
-Opened when the ```info.jar``` file is executed.
+Opened when the **[info.jar](https://github.com/ryan-byrne/openwfom/blob/master/openwfom/JavaGUI/src/infoScreen/views/infoScreen.java)** file is executed.
 
 ![Info GUI](https://imgur.com/dSuRcU4.png)
 
@@ -96,7 +96,7 @@ If there is no ```archive.json``` file, an empty one is created.
 
 ## Camera GUI
 
-Opened when the ```camera.jar``` file is executed.
+Opened when the **[camera.jar](https://github.com/ryan-byrne/openwfom/blob/master/openwfom/JavaGUI/src/cameraScreen/views/cameraScreen.java)** file is executed.
 
 ![Camera GUI](https://imgur.com/JHiVaWR.png)
 
@@ -108,7 +108,7 @@ Once the preview has begun, the **Continue** button will be enabled, and the set
 
 ## Strobe GUI
 
-Opened when the ```strobe.jar``` file is executed.
+Opened when the **[strobe.jar](https://github.com/ryan-byrne/openwfom/blob/master/openwfom/JavaGUI/src/strobeScreen/views/strobeScreen.java)** file is executed.
 
 ![Strobe GUI](https://imgur.com/JeFiL8Z.png)
 
@@ -128,10 +128,24 @@ When this mode is selected, pressing any of the color buttons will place them in
 
 ## 4. Stim GUI
 
-Opened when the ```stim.jar``` file is executed.
+Opened when the **[stim.jar](https://github.com/ryan-byrne/openwfom/blob/master/openwfom/JavaGUI/src/stimScreen/views/stimScreen.java)** file is executed.
 
 ![Stim GUI](https://imgur.com/nl0kls4.png)
 
-## 5. Preview GUI
+The Stim GUI asks the user if they would like to enable **Stim Functionality**. If not, the text boxes pertaining to stim are disabled. When the **Continue** button is pressed, ```stim``` is added to ```settings.json```, but left blank, and the ```run``` section is populated with the provided  *Running Time* and *# of Runs*.
+
+However, if **Stim Functionality** is chosen, these boxes are enabled. They will automatically update the values in *Running Time* and *# of Runs*, and send their values to both the ```settings.json``` and the [Arduino](https://example.com).
+
+## Preview GUI
+
+The final GUI is the Preview GUI, which opens when **[preview.jar](https://github.com/ryan-byrne/openwfom/blob/master/openwfom/JavaGUI/src/previewScreen/views/previewScreen.java)** is executed.
+
+![Preview GUI](https://i.imgur.com/xtnZIDb.png)
+
+Each setting contained within ```settings.json``` is now shown on the screen. They can be edited by selecting their corresponding **Edit** button, which will delete the previous settings in ```settings.json```, which will then trigger that particularly GUI to reopen.
+
+These settings can also be saved and sent to the ```archive.json``` file by selecting the **Save Settings?** checkbox, enter a name, and pressing **Save Settings**. The next time you open the **Info GUI**, these settings will be presented as an option.
+
+Selecting the **Begin Acquisition** button will, you guessed it, start the acquisition. Python is now able to recognize the completed ```settings.json``` file and will start an acquisition in SOLIS via the ```acquire.pgm``` script via the same means that were used for the ```set_parameters.pgm``` script. 
 
 ## 6. Settings Deployed
