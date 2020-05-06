@@ -147,5 +147,3 @@ Each setting contained within ```settings.json``` is now shown on the screen. Th
 These settings can also be saved and sent to the ```archive.json``` file by selecting the **Save Settings?** checkbox, enter a name, and pressing **Save Settings**. The next time you open the **Info GUI**, these settings will be presented as an option.
 
 Selecting the **Begin Acquisition** button will, you guessed it, start the acquisition. Python is now able to recognize the completed ```settings.json``` file and will start an acquisition in SOLIS via the ```acquire.pgm``` script via the same means that were used for the ```set_parameters.pgm``` script. 
-
-## 6. Settings Deployed
