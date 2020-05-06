@@ -1,7 +1,7 @@
-## set_parameters.pgm
+## Setting Parameters
 
 [set_parameters.pgm](https://github.com/ryan-byrne/openwfom/blob/master/openwfom/resources/solis_scripts/set_parameters.pgm)
 
-## acquire.pgm
+## Starting Acquisition
 
 [acquire.pgm](https://github.com/ryan-byrne/openwfom/blob/master/openwfom/resources/solis_scripts/acquire.pgm)
