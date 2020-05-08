@@ -56,3 +56,24 @@ Refer the the diagram for wiring.
 # Software
 
 To install the required software for OpenWFOM, see the README on [OpenWFOM's repository page](https://www.github.com/ryan-byrne/wfom).
+
+```
+openwfom/
+|
+|-- __init__.py   <-- Blank File (For Packaging)
+|-- wfom.py       <-- Main WFOM Module
+|-- command_line.py <-- Adds scripts to PATH
+|
+|-- JavaGUI/
+|   |-- JARs/
+|   |   |-- *.jar <-- GUI JARs
+|   |   
+|-- resources/
+|   |-- arduino/
+|   |   |-- *.ino <-- Arduino Code
+|   |-- asciiart/
+|   |   |-- *.txt <-- ASCII Mouse Drawings
+|   |-- solis_scripts/
+|   |   |-- *.pgm <-- Andor Basic Scripts
+|
+```
