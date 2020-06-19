@@ -1,16 +1,73 @@
-# Camera
+```OpenWFOM``` was tested using the following components (64-Bit Windows):
+* [AndorSDK 3.14.3]()
+* [Andor's Zyla 5.5 sCMOS Camera](https://andor.oxinst.com/products/scmos-camera-series/zyla-5-5-scmos)
+* [Bitflow's Karbon CL2-D](https://www.bitflow.com/products/legacy-products/karbon-cl2-d/) - *Discontinued*
+* [Spinnaker SDK 2.0.0](https://meta.box.lenovo.com/v/link/view/a1995795ffba47dbbe45771477319cc3)
+* [Blackfly S USB3](https://www.flir.com/products/blackfly-s-usb3/)
 
-The camera used on the OpenWFOM system is an [Andor Zyla sCMOS](https://andor.oxinst.com/products/scmos-camera-series/zyla-4-2-scmos), with sCMOS standing for Complementary Metal-Oxide Semiconductor.
+But should be compatible with any of:
+* [Andor's sCMOS Cameras](https://andor.oxinst.com/products/fast-and-sensitive-scmos-cameras)
+* [FLIR's USB3 Cameras](https://www.flir.com/search/?query=usb3&currentMarketId=DEFAULT&currentLanguageCode=en-US)
+* [Bitflow's CameraLink Frame Grabbers](https://www.bitflow.com/products/camera-link/).  
 
-![Image of an Andor Zyla cMOS](https://andor.oxinst.com/assets/components/phpthumbof/cache/97250eb3150271782826176776610498591.c6c195de2b159dd0d16c4550e9629a70.png)
+# Installing the Andor SDK
 
-Camera Capabilities
-* 100 Full Frame fps via [CameraLink](https://andor.oxinst.com/assets/uploads/andor-support-resources/FAQ028.pdf)
-* 4.2 Mp Resolution
-* 82% [Quantum Efficiency](https://www.photometrics.com/learn/imaging-topics/quantum-efficiency)
+## On Windows
 
-## Camera Setup
+After downloading the executable, run it to install the necessary drivers and libraries to your system.
 
-### Assembly
+### Add AndorSDK to your PATH
 
-### Link to Computer
+In order for the ```OpenWFOM``` to see the drivers and libraries installed by the SDK, the directory ```C:\Program Files\Andor SDK3``` to your path.
+
+If you are unfamiliar how to do so, follow [this guide](https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10/).
+
+## On Linux
+
+Installing on Linux is as simple as opening a new ```Terminal```, navigating to where you've downloaded your ```andor-sdk3-VERSION.tar```, and entering:
+
+```
+tar -xf andor-sdk3-VERSION.tgz
+sudo ./install_andor
+```
+
+Replacing VERSION, with the version of the SDK you've downloaded.
+
+# Installing the Spinnaker SDK
+
+Download the [Spinnaker SDK](https://meta.box.lenovo.com/v/link/view/a1995795ffba47dbbe45771477319cc3) executable for your system, and run it.
+
+## Adding PySpin
+
+Once the core Spinnaker SDK drivers have been installed, download the .zip for your system and version of python from the [Spinnaker website](https://meta.box.lenovo.com/v/link/view/a1995795ffba47dbbe45771477319cc3). For example, someone using 64-bit Windows with Python 3.8 should download ```spinnaker_python-2.0.0.146-cp38-cp38-win_amd64.zip```.
+
+Unzip the file, and navigate within its unzipped directory. In your [virtual environment](), run:
+
+```
+pip install wheel
+pip install spinnaker_python-2.0.0.146-cp38-cp38-win_amd64.whl
+```
+
+In the case of 64-Bit Windows and Python 3.8.
+
+# Installing the Frame Grabber
+
+![Karbon1](https://i.imgur.com/0QrAL0u.jpg)
+
+Power down your PC. If you do not have any free x16 PCIe slots, remove whichever components are taking them up.
+
+![Karbon2](https://i.imgur.com/GO3YQDI.jpg)
+
+Install the Frame Grabber into the PCIe slot.
+
+![Karbon3](https://i.imgur.com/30DAaPm.jpg)
+
+Attach both CameraLink cables to the back of the frame grabber with their ends labeled "CAM".
+
+![Karbon4](https://i.imgur.com/GSO62c4.jpg)
+
+Ensure CL-1 and CL-2 are attached to the correct slots, and attach the other ends to the camera.
+
+![Karbon5](https://i.imgur.com/pyj4Sk1.jpg)
+
+ 
