@@ -1,4 +1,11 @@
-```OpenWFOM``` was tested using the following components (64-Bit Windows):
+Required System Capabilities to run ```OpenWFOM```:
+* Windows 10
+* 2.68 GHz Quad Core
+* 8 GB of RAM
+* Hard Drive: 850 MB/s Continuous Write
+* PCI Express x8 or greater
+
+It was tested using the following components (64-Bit Windows):
 * [AndorSDK 3.14.3]()
 * [Andor's Zyla 5.5 sCMOS Camera](https://andor.oxinst.com/products/scmos-camera-series/zyla-5-5-scmos)
 * [Bitflow's Karbon CL2-D](https://www.bitflow.com/products/legacy-products/karbon-cl2-d/) - *Discontinued*
@@ -6,6 +13,7 @@
 * [Blackfly S USB3](https://www.flir.com/products/blackfly-s-usb3/)
 
 But should be compatible with any of:
+* Linux or Windows ([in headless mode](https://github.com/ryan-byrne/openwfom/wiki/_new#without-solis))
 * [Andor's sCMOS Cameras](https://andor.oxinst.com/products/fast-and-sensitive-scmos-cameras)
 * [FLIR's USB3 Cameras](https://www.flir.com/search/?query=usb3&currentMarketId=DEFAULT&currentLanguageCode=en-US)
 * [Bitflow's CameraLink Frame Grabbers](https://www.bitflow.com/products/camera-link/).  
