@@ -25,29 +25,4 @@ COM4
 
 # Wiring the Arduino
 
-Refer the the diagram for wiring.
-
-# Software
-
-To install the required software for OpenWFOM, see the README on [OpenWFOM's repository page](https://www.github.com/ryan-byrne/wfom).
-
-```
-openwfom/
-|
-|-- __init__.py   <-- Blank File (For Packaging)
-|-- wfom.py       <-- Main WFOM Module
-|-- command_line.py <-- Adds scripts to PATH
-|
-|-- JavaGUI/
-|   |-- JARs/
-|   |   |-- *.jar <-- GUI JARs
-|   |   
-|-- resources/
-|   |-- arduino/
-|   |   |-- *.ino <-- Arduino Code
-|   |-- asciiart/
-|   |   |-- *.txt <-- ASCII Mouse Drawings
-|   |-- solis_scripts/
-|   |   |-- *.pgm <-- Andor Basic Scripts
-|
-```
+Control of the LED Drivers requires a TTL signal to be sent from the Arduino's digital I/O pins, which the Arduino Mega 2560 has over 50 of. The example below 
