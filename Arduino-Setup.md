@@ -25,6 +25,6 @@ COM4
 
 # Wiring the Arduino
 
-Control of the LED Drivers requires a TTL signal to be sent from the Arduino's digital I/O pins, which the Arduino Mega 2560 has over 50 of. The example below:
+Control of the LED Drivers requires a TTL signal to be sent from the Arduino's digital I/O pins, which the Arduino Mega 2560 has over 50 of. The example below show how one would be wired 
 
 ![arduino_diagram](https://i.imgur.com/CgqLR7T.png)
