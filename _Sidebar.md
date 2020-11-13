@@ -1,3 +1,3 @@
 ## [Home](https://github.com/ryan-byrne/pywfom/wiki)
 ## Compatible Cameras
-> ### Andor SDK3
+> ### Andor
