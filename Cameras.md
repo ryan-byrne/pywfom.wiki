@@ -1,12 +1,5 @@
 # System Requirements
 
-Machine Capabilities for ```OpenWFOM```:
-* Windows 10 or Linux (headless only)
-* 2.68 GHz Quad Core
-* 8 GB of RAM
-* Hard Drive: 850 MB/s Continuous Write
-* PCI Express x8 or greater
-
 The current version was tested using
 * [Windows 10, 64-Bit]()
 * [AndorSDK 3.14.3]()
