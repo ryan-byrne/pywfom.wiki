@@ -1,4 +1,4 @@
-# Using the Andor SDK3
+# Installing the Andor SDK3
 
 ## Windows
 
@@ -19,6 +19,6 @@ tar -xf andor-sdk3-VERSION.tgz
 sudo ./install_andor
 ```
 
-# Using Solis
+# (Optional) Installing Solis
 
 If instead you would prefer to run ```pywfom``` in ```SOLIS Mode```, you must first install [Solis](https://andor.oxinst.com/products/solis-software/), which comes with any purchase on an Andor sCMOS Camera. If you have misplaced your disk, or never received one, simply reach out to [Andor Support](https://andor.oxinst.com/support/) for a copy.
