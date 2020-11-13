@@ -1,7 +1,3 @@
-# Installing Solis (for Solis Mode)
-
-An installation disk of [Andor Solis](https://andor.oxinst.com/products/solis-software/) comes with any purchase on an Andor sCMOS Camera. If you have misplaced your disk, or never received one, simply reach out to [Andor Support](https://andor.oxinst.com/support/) for a copy.
-
 # Installing the Andor SDK (for Headless Mode)
 
 ## On Windows
@@ -24,3 +20,7 @@ sudo ./install_andor
 ```
 
 Replacing VERSION, with the version of the SDK you've downloaded.
+
+# Using Solis (for Solis Mode)
+
+An installation disk of [Andor Solis](https://andor.oxinst.com/products/solis-software/) comes with any purchase on an Andor sCMOS Camera. If you have misplaced your disk, or never received one, simply reach out to [Andor Support](https://andor.oxinst.com/support/) for a copy.
