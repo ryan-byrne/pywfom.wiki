@@ -1,4 +1,3 @@
-## Home
-> [OpenWFOM](example.org)
+## [Home](example.org)
 ## Cameras
 > ### Andor SDK3
