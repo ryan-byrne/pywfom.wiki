@@ -1,17 +1,29 @@
-<p align="center"><img src="https://i.imgur.com/0QrAL0u.jpg" width="400"></p>
+<figure>
+    <p align="center"><img src='https://i.imgur.com/0QrAL0u.jpg' width=800/></p>
+    <p align="center"><figcaption>Bitflow Karbon CL2 Frame Grabber</figcaption></p>
+</figure>
 
-Power down your PC. If you do not have any free x16 PCIe slots, remove whichever components are taking them up.
+<figure>
+    <p align="center"><img src='https://i.imgur.com/GO3YQDI.jpg' width=800/></p>
+    <p align="center"><figcaption>Power down your PC. If you do not have any free x16 PCIe slots, remove whichever components are taking them up.
+</figcaption></p>
+</figure>
 
-![Karbon2](https://i.imgur.com/GO3YQDI.jpg)
+<figure>
+    <p align="center"><img src='https://i.imgur.com/30DAaPm.jpg' width=800/></p>
+    <p align="center"><figcaption>Install the Frame Grabber into the PCIe slot.
+</figcaption></p>
+</figure>
 
-Install the Frame Grabber into the PCIe slot.
+<figure>
+    <p align="center"><img src='https://i.imgur.com/GSO62c4.jpg' width=800/></p>
+    <p align="center"><figcaption>Attach both CameraLink cables to the back of the frame grabber with their ends labeled "CAM".
+</figcaption></p>
+</figure>
 
-![Karbon3](https://i.imgur.com/30DAaPm.jpg)
-
-Attach both CameraLink cables to the back of the frame grabber with their ends labeled "CAM".
-
-![Karbon4](https://i.imgur.com/GSO62c4.jpg)
-
+<figure>
+    <p align="center"><img src='https://i.imgur.com/pyj4Sk1.jpg' width=800/></p>
+    <p align="center"><figcaption>
 Ensure CL-1 and CL-2 are attached to the correct slots, and attach the other ends to the camera.
-
-![Karbon5](https://i.imgur.com/pyj4Sk1.jpg)
+</figcaption></p>
+</figure>
