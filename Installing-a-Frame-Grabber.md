@@ -1,3 +1,6 @@
+## About
+Before using an Andor sCMOS Camera with ```pywfom```, you must first install a ***Frame Grabber*** on your machine.
+
 ## System Requirements
 * Windows 10 or Linux
 * **2.68 GHz** Quad Core
