@@ -64,6 +64,7 @@ Within ```config.json```, the settings are formatted as:
         "stim":7.0,
         "post_stim":8.0
       }
+
     ]
 ```
 ***NOTE:*** It is **highly recommended** you edit any settings from the [```pywfom``` GUI](), to prevent mishandled information and/or data in ```config.json```.
