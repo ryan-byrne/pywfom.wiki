@@ -31,6 +31,4 @@ The following are main components of the system (with the devices used by LFOI i
 <p align="center"><img align="center" height=200 src="https://github.com/ryan-byrne/pywfom/blob/master/docs/Legacy/neurovascular.gif"></p>
 <p align="center"><i>Resting state neural and hemodynamic activity in the awake mouse brain</i></p>
 
-## More Information
-
-For a more in-depth description of WFOM and it's applications, refer to [this paper](https://www.ncbi.nlm.nih.gov/pubmed/27574312)
+**For a more in-depth description of WFOM and it's applications, refer to [this paper](https://www.ncbi.nlm.nih.gov/pubmed/27574312)**
