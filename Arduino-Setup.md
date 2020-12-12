@@ -29,6 +29,9 @@ Other settings can be found below (with example messages in parenthesis).
 * **Stim Pins** (*i.e.* ```s13s15s17```) - Sets the pins to be used for Stim
 * **Stim Function** (*i.e.* ```f5.0f7.0f10.0```) - Sets stim function (pre stim, stim, and post stim)
 
+### Encoders
+* **Encoder Pins** (*i.e.* ```e6e7e10e12e13e15e```) - Sets the pins to be monitored for rotary encoders
+
 ### Clear
 * **Clear all settings** (*i.e.* ```C```) - Clears all settings from the Arduino
 
@@ -63,4 +66,8 @@ Within ```config.json```, the settings are formatted as:
       }
     ]
 ```
-***NOTE:*** It is **highly recommended** you edit any settings from the [```pywfom``` GUI](), to prevent mishandled information and/or data.
+***NOTE:*** It is **highly recommended** you edit any settings from the [```pywfom``` GUI](), to prevent mishandled information and/or data in ```config.json```.
+
+## Wiring
+
+Once your settings have been sent to the **Arduino**, it's time to wire your **cameras** and **LED Drivers**.
