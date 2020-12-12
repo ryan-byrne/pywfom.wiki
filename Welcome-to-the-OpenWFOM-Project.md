@@ -14,7 +14,7 @@ The following are main components of the system (with the devices used by LFOI i
 * (Optional) **Additional Cameras** ([FLIR Blackfly3](https://www.flir.com/products/blackfly-s-usb3/)) - _Capture additional mouse behaviors_ 
 
 
-## Applications for WFOM
+## Applications
 
 <p align="center"><img align="center" height=300 src="https://hillmanlab.zuckermaninstitute.columbia.edu/sites/default/files/styles/cu_crop/public/content/mouse_brain_sq.jpg?itok=xOQ3QMdn"></p>
 <p align="center"><i>Regions seen to flash in resting-state WFOM recordings of neural activity</i></p>
