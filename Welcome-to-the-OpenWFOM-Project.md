@@ -1,5 +1,3 @@
-## Welcome to the OpenWFOM Project
-
 **Wide Field Optical Mapping (WFOM)** allows for real-time imaging of the brain in awake, behaving mice, and is a result of the work of the **[Laboratory for Optical Imaging](https://hillmanlab.zuckermaninstitute.columbia.edu/)**, which is part of **Columbia University's [Zuckerman Institute](https://zuckermaninstitute.columbia.edu/)**.
 
 **OpenWFOM** is an attempt to disseminate this technique, as well as its required technology to the Open-Source community.
