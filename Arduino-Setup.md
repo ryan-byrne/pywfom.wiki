@@ -4,11 +4,36 @@ An **[Arduino](https://www.arduino.cc/)** is required to sync the exposure of th
 
 1. Connect your PC to the desired **Arduino** via USB (_[Mega-2560](https://store.arduino.cc/usa/mega-2560-r3) is suggested for its superior performance and reliability_)
 2. Download **[the latest version of the Arduino code](https://github.com/ryan-byrne/pywfom/blob/master/pywfom/utils/pywfom_v0_0_1/pywfom_v0_0_1.ino)**
-3. Open the code in the **[Arduino IDE](https://www.arduino.cc/en/Main.Software)**, then deploy it to your device
+3. Open the code in the **[Arduino IDE](https://www.arduino.cc/en/Main.Software)** and deploy it to your device
 
 Your **Arduino** is now able to receive settings from ```pywfom```.
 
 ## Settings
+
+Settings are established on the **Arduino** via **Serial Messages** sent from the ```pywfom``` package, which the **Arduino** knows to interpret as particular commands.
+
+For example, ```pywfom``` sending the message ```p6p7p10p``` sets the **LED Pins** on the **Arduino** to ```6```, ```7```, and ```10```.
+
+Other settings can be found below (with example messages in parenthesis).
+
+### LEDs
+* **LED Pins** (*i.e.* ```p6p7p10p```) - Sets the pins to be controlled and strobed as `LEDs`
+* **Toggle LED** (*i.e.* ```T10```) - Toggles the LED at a specified pin (on/off)
+* **Strobe LEDs** (*i.e.* ```S```) - Toggles whether the LEDs are strobing
+* **Clear LEDs** (*i.e.* ```c```) - Turns off all LEDs
+
+### Trigger
+* **Trigger Pin** (*i.e.* ```t5```) - Sets the pins that looks for a trigger from the main camera
+
+### Stim
+* **Stim Pins** (*i.e.* ```s13s15s17```) - Sets the pins to be used for Stim
+* **Stim Function** (*i.e.* ```f5.0f7.0f10.0```) - Sets stim function (pre stim, stim, and post stim)
+
+### Clear
+* **Clear all settings** (*i.e.* ```C```) - Clears all settings from the Arduino
+
+## config.json
+
 ```json
   "arduino": {
     "port": "COM4",
