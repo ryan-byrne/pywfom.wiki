@@ -13,6 +13,7 @@ The following are main components of the system (with the devices used by LFOI i
 * **Arduino** ([MEGA 2560](https://store.arduino.cc/usa/mega-2560-r3)) - _Controls LED Strobing and stim, as well as triggering additional cameras_
 * (Optional) **Additional Cameras** ([FLIR Blackfly3](https://www.flir.com/products/blackfly-s-usb3/)) - _Capture additional mouse behaviors_ 
 
+**For a detailed guide of how to set up your WFOM system visit [this page]()**
 
 ## Applications
 
