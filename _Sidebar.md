@@ -1,5 +1,5 @@
 ## [Home](https://github.com/ryan-byrne/pywfom/wiki)
-## Camera Setup
+## [Camera Setup](https://github.com/ryan-byrne/pywfom/wiki/Camera-Setup)
 > ### Andor
 >> #### [Installing a Frame Grabber](https://github.com/ryan-byrne/pywfom/wiki/Installing-a-Frame-Grabber)
 >> #### [Installing the Andor SDK3](https://github.com/ryan-byrne/pywfom/wiki/Cameras:-Installing-the-Andor-SDK3#installing-the-andor-sdk3)
