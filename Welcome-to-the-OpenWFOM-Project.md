@@ -2,7 +2,7 @@
 
 **OpenWFOM** is an attempt to disseminate this technique, as well as its required technology to the Open-Source community.
 
-## WFOM Setup
+## Setup
 
 <p align="center"><img align="center" height=400 src="https://hillmanlab.zuckermaninstitute.columbia.edu/sites/default/files/styles/cu_crop/public/private/images/WFOMfigure1.png?itok=0jRAlae7"></p>
 <p align="center"><i>Simple diagram of the WFOM Setup</i></p>
