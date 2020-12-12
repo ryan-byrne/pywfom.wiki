@@ -1,4 +1,4 @@
-## [Home](https://github.com/ryan-byrne/pywfom/wiki)
+## [Home](https://github.com/ryan-byrne/pywfom/wiki/Welcome-to-the-OpenWFOM-Project)
 ## [Camera Setup](https://github.com/ryan-byrne/pywfom/wiki/Camera-Setup)
 > ### Andor
 >> #### [Installing a Frame Grabber](https://github.com/ryan-byrne/pywfom/wiki/Installing-a-Frame-Grabber)
