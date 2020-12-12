@@ -1,5 +1,13 @@
 An **[Arduino](https://www.arduino.cc/)** is required to sync the exposure of the main imaging camera to both the strobing of the LED array as well as the exposure of any additional cameras.
 
+## Installing Code
+
+1. Connect your PC to the desired **Arduino** via USB (_[Mega-2560](https://store.arduino.cc/usa/mega-2560-r3) is suggested for its superior performance and reliability_)
+2. Download **[the latest version of the Arduino code](https://github.com/ryan-byrne/pywfom/blob/master/pywfom/utils/pywfom_v0_0_1/pywfom_v0_0_1.ino)**
+3. Open the code in the **[Arduino IDE](https://www.arduino.cc/en/Main.Software)**, then deploy it to your device
+
+Your **Arduino** is now able to receive settings from ```pywfom```.
+
 ## Settings
 ```json
   "arduino": {
