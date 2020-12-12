@@ -32,7 +32,9 @@ Other settings can be found below (with example messages in parenthesis).
 ### Clear
 * **Clear all settings** (*i.e.* ```C```) - Clears all settings from the Arduino
 
-## config.json
+## Format in ```config.json```
+
+Within ```config.json```, the settings are formatted as:
 
 ```json
   "arduino": {
@@ -61,3 +63,4 @@ Other settings can be found below (with example messages in parenthesis).
       }
     ]
 ```
+***NOTE:*** It is **highly recommended** you edit any settings from the [```pywfom``` GUI](), to prevent mishandled information and/or data.
