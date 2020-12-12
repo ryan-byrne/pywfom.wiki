@@ -1,30 +1,30 @@
-```OpenWFOM``` utilizes an [Arduino Mega 2560](https://store.arduino.cc/usa/mega-2560-r3) to handle LED strobing, stim generation, and camera synchronization. 
+An **[Arduino](https://www.arduino.cc/)** is required to sync the exposure of the main imaging camera to both the strobing of the LED array as well as the exposure of any additional cameras.
 
-# Initial Setup
-
-## Programming the Arduino
-
-Start by downloading the [OpenWFOM Arduino Code](https://github.com/ryan-byrne/openwfom/blob/master/openwfom/control/WFOM_COMMUNICATION/WFOM_COMMUNICATION.ino). Open it in the Arduino IDE and [Upload it to the Arduino](https://www.arduino.cc/en/Guide/HomePage)
-
-## Setting the WFOM_ARDUINO System Variable
-
-In order for ```OpenWFOM``` to recognize the Arduino when it is plugged in, you must set the ```WFOM_ARDUINO``` system variable. 
-
-1. Plug your Arduino into an open USB port. 
-2. Next, open ```Device Manager``` from the Start Menu and [identify the COM port your Arduino has attached to](https://www.swarthmore.edu/NatSci/echeeve1/Class/E02/Lab01/PortID.html).
-3. Open your [System's Environment Variables](https://www.architectryan.com/2018/08/31/how-to-change-environment-variables-on-windows-10/) and create a new variable ```WFOM_ARDUINO```. Set it equal to the COM Port.
-4. Confirm you've set the variable by opening up a new Command Prompt and entering:
+## Settings
+```json
+  "arduino": {
+    "port": "COM4",
+    "strobing": {
+      "leds":[
+        {
+          "name":"blue",
+          "pin":7
+        },
+        {
+          "name":"green",
+          "pin":8
+        }
+      ],
+      "trigger":5
+    },
+    "stim": [
+      {
+        "name":"default",
+        "type":"2PinStepper",
+        "pins":[5,6],
+        "pre_stim":4.0,
+        "stim":7.0,
+        "post_stim":8.0
+      }
+    ]
 ```
-echo %WFOM_ARDUINO%
-```
-5. The COM Port should then be printed below, i.e.:
-```
-> echo %WFOM_ARDUINO%
-COM4
-```
-
-# Wiring the Arduino
-
-Control of the LED Drivers requires a TTL signal to be sent from the Arduino's digital I/O pins, which the Arduino Mega 2560 has over 50 of. The example below show how one would be wired 
-
-![arduino_diagram](https://i.imgur.com/CgqLR7T.png)
