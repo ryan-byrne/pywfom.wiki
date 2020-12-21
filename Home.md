@@ -1,4 +1,7 @@
-# <img height=50 src="https://github.com/ryan-byrne/pywfom/raw/master/pywfom/img/icon.png"> Welcome to OpenWFOM! <img height=50 src="https://github.com/ryan-byrne/pywfom/raw/master/pywfom/img/icon.png">
+## <img height=40 src="https://github.com/ryan-byrne/pywfom/raw/master/pywfom/img/icon.png"> Welcome to OpenWFOM! <img height=50 src="https://github.com/ryan-byrne/pywfom/raw/master/pywfom/img/icon.png">
 
-### 1. [Background]() - Learn about WFOM
-### 2. [Setup]() - How to Setup your System
+Jump to:
+
+> * **[Background]()** - *Learn about WFOM*
+> * **[Setup]()** - *How to Assemble Your System*
+> * **[Compatible Cameras]()** - *Available cameras to be used with WFOM*
