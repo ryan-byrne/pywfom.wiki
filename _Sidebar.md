@@ -1,4 +1,4 @@
-# [Home](https://github.com/ryan-byrne/pywfom/wiki/Welcome-to-the-OpenWFOM-Project)
+# [Background](https://github.com/ryan-byrne/pywfom/wiki/background)
 # Setup
 > ## [Cameras](https://github.com/ryan-byrne/pywfom/wiki/Camera-Setup)
 >> ### Andor
