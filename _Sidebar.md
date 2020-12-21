@@ -1,5 +1,5 @@
 # [Background](https://github.com/ryan-byrne/pywfom/wiki/background)
-# Setup
+# [Setup](https://github.com/ryan-byrne/pywfom/wiki/setup)
 > ## [Cameras](https://github.com/ryan-byrne/pywfom/wiki/Camera-Setup)
 >> ### Andor
 >>> #### [Installing a Frame Grabber](https://github.com/ryan-byrne/pywfom/wiki/Installing-a-Frame-Grabber)
