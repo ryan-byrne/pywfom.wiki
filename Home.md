@@ -11,3 +11,5 @@
 > **[SpinnakerSDK]()** - Using a Spinnaker Camera with ```pywfom```
 
 > **[Basic Webcams]()** - Using a Built-In or USB Cameras with ```pywfom```
+
+### **[Arduino]()** - *Control stim, strobing, and data acquisition*
