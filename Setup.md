@@ -10,7 +10,7 @@
 The **WFOM System** (*Suggested devices are in parenthesis*):
 * ***sCMOS Camera*** ([Andor Zyla](https://andor.oxinst.com/products/scmos-camera-series/zyla-4-2-scmos)) - _Captures images of the specimen_
 * ***LED Drivers*** ([Thorlabs](https://www.thorlabs.com/newgrouppage9.cfm?objectgroup_id=2616)) - _Strobe at specified wavelengths to capture neural activity and/or hemodynamics_
-* ***Mounted LED Array*** ([Thorlabs](https://www.thorlabs.com/newgrouppage9.cfm?objectgroup_id=2692)) - _Strobe at specified wavelengths to capture neural activity and/or hemodynamics_
+* ***LED Array*** ([Thorlabs](https://www.thorlabs.com/newgrouppage9.cfm?objectgroup_id=2692)) - _Strobe at specified wavelengths to capture neural activity and/or hemodynamics_
 * ***Arduino*** ([MEGA 2560](https://store.arduino.cc/usa/mega-2560-r3)) - _Controls LED Strobing and stim, as well as triggering additional cameras_
 
 > * (Optional) _**Additional Cameras** ([FLIR Blackfly3](https://www.flir.com/products/blackfly-s-usb3/)) - Capture mouse behaviors_
