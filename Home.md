@@ -1,7 +1,11 @@
 ## <img height=40 src="https://github.com/ryan-byrne/pywfom/raw/master/pywfom/img/icon.png"> Welcome to OpenWFOM! <img height=50 src="https://github.com/ryan-byrne/pywfom/raw/master/pywfom/img/icon.png">
 
-Jump to:
+### **[Background]()** - *Learn about WFOM*
+### **[Setup]()** - *How to Assemble Your System*
+### **[Cameras]()** - *Available cameras to be used with WFOM*
 
-> * **[Background]()** - *Learn about WFOM*
-> * **[Setup]()** - *How to Assemble Your System*
-> * **[Compatible Cameras]()** - *Available cameras to be used with WFOM*
+> **[Install a Frame Grabber]()** - Add a frame grabber for use with your sCMOS Camera
+
+> **[AndorSDK3]()** - Using an Andor Camera with ```pywfom```
+
+> **[SpinnakerSDK]()** - Using a Spinnaker Camera with ```pywfom```
