@@ -10,11 +10,11 @@
 **WFOM** is currently being used on a wide range of studies, including:
 
 **<h3 align="center"> <a href="https://hillmanlab.zuckermaninstitute.columbia.edu/content/neurovascular-coupling">Neurovascular Coupling</a></h3>**
-<p align="center"><img align="center" height=200 src="https://github.com/ryan-byrne/pywfom/blob/master/files/Legacy/seizure.gif"></p>
+<p align="center"><img align="center" height=200 src="https://github.com/ryan-byrne/pywfom/blob/master/files/pics/seizure.gif"></p>
 <p align="center"><i>Seizure caused by tumor growth imaged using WFOM</i></p>
 
 **<h3 align="center"> <a href="https://hillmanlab.zuckermaninstitute.columbia.edu/content/resting-state-dynamics">Resting-State Activity</a></h3>**
-<p align="center"><img align="center" height=200 src="https://github.com/ryan-byrne/pywfom/blob/master/files/Legacy/neurovascular.gif"></p>
+<p align="center"><img align="center" height=200 src="https://github.com/ryan-byrne/pywfom/blob/master/files/pics/neurovascular.gif"></p>
 <p align="center"><i>Resting state neural and hemodynamic activity in the awake mouse brain</i></p>
 
 **For a more in-depth description of WFOM and it's applications, refer to [this paper](https://www.ncbi.nlm.nih.gov/pubmed/27574312)**
