@@ -4,7 +4,7 @@
 2. The **Arduino** ([programmed by ```pywfom```]()) then sends a TTL signal to the next **LED Driver**
 3. This process repeats for the duration of the acquisition
 
-<p align="center"><img height=400 src="https://github.com/ryan-byrne/pywfom/blob/master/files/wfom_strobe.gif"></p>
+<p align="center"><img height=400 src="https://github.com/ryan-byrne/pywfom/blob/master/files/pics/wfom_strobe.gif"></p>
 <p align="center"><i>Simple animation of WFOM Strobing</i></p>
 
 The **WFOM System** (*Suggested devices are in parenthesis*):
