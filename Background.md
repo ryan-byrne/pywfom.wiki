@@ -2,20 +2,19 @@
 
 **OpenWFOM** is an attempt to disseminate this technique, as well as its required technology to the Open-Source community.
 
-## Applications
-
 <p align="center"><img align="center" height=300 src="https://hillmanlab.zuckermaninstitute.columbia.edu/sites/default/files/styles/cu_crop/public/content/mouse_brain_sq.jpg?itok=xOQ3QMdn"></p>
 <p align="center"><i>Regions seen to flash in resting-state WFOM recordings of neural activity</i></p>
 
+## Applications
+
 **WFOM** is currently being used on a wide range of studies, including:
 
-* **[Neurovascular coupling](https://hillmanlab.zuckermaninstitute.columbia.edu/content/neurovascular-coupling)**
-<p align="center"><img align="center" height=200 src="https://github.com/ryan-byrne/pywfom/blob/master/docs/Legacy/seizure.gif"></p>
+**<h3 align="center"> <a href="https://hillmanlab.zuckermaninstitute.columbia.edu/content/neurovascular-coupling">Neurovascular Coupling</a></h3>**
+<p align="center"><img align="center" height=200 src="https://github.com/ryan-byrne/pywfom/blob/master/files/Legacy/seizure.gif"></p>
 <p align="center"><i>Seizure caused by tumor growth imaged using WFOM</i></p>
 
-* **[Resting state activity](https://hillmanlab.zuckermaninstitute.columbia.edu/content/resting-state-dynamics)**
-
-<p align="center"><img align="center" height=200 src="https://github.com/ryan-byrne/pywfom/blob/master/docs/Legacy/neurovascular.gif"></p>
+**<h3 align="center"> <a href="https://hillmanlab.zuckermaninstitute.columbia.edu/content/resting-state-dynamics">Resting-State Activity</a></h3>**
+<p align="center"><img align="center" height=200 src="https://github.com/ryan-byrne/pywfom/blob/master/files/Legacy/neurovascular.gif"></p>
 <p align="center"><i>Resting state neural and hemodynamic activity in the awake mouse brain</i></p>
 
 **For a more in-depth description of WFOM and it's applications, refer to [this paper](https://www.ncbi.nlm.nih.gov/pubmed/27574312)**
